@@ -1,11 +1,15 @@
 # IT salary forecast for Kazakhstan
 
 Paste an IT vacancy and get a salary forecast in KZT, an 80% range and the reasons behind it.
-The model is trained on hh.kz vacancies; the page is a small FastAPI app that runs on a laptop.
+The model is trained on hh.kz vacancies.
+
+**[Try it online](https://huggingface.co/spaces/kukonish/it-salary-kz)** (the page is in Russian, nothing to install)
 
 ![Explanation of one forecast](results/shap_example.png)
 
-## Run the demo
+## Run the demo locally
+
+A small FastAPI app with the same page and an API.
 
 Python 3.10+. The trained model is in the repository, no data download is needed.
 
@@ -27,7 +31,7 @@ curl -X POST localhost:8010/api/predict -H "Content-Type: application/json" \
 
 ### Version without a server
 
-`space/` holds the same demo as a static page: the trees and TreeSHAP run in the browser (for Hugging Face Spaces, SDK "Static").
+`space/` holds the same demo as a static page: the trees and TreeSHAP run in the browser (this is what the [online demo](https://huggingface.co/spaces/kukonish/it-salary-kz) runs).
 `tests/test_space.py` checks that it gives the same forecasts as the Python model on all 3,854 vacancies.
 
 ```bash
