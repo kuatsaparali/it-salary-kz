@@ -25,6 +25,15 @@ curl -X POST localhost:8010/api/predict -H "Content-Type: application/json" \
   -d '{"title": "Middle Python Developer", "description": "FastAPI, Docker, Kafka", "city": "Астана", "experience": "between3And6"}'
 ```
 
+### Version without a server
+
+`space/` holds the same demo as a static page: the trees and TreeSHAP run in the browser (for Hugging Face Spaces, SDK "Static").
+`tests/test_space.py` checks that it gives the same forecasts as the Python model on all 3,854 vacancies.
+
+```bash
+python3 -m http.server 8011 --directory space
+```
+
 ## Data
 
 [chagatai-htr/headhunter-kazakhstan-all-regions](https://huggingface.co/datasets/chagatai-htr/headhunter-kazakhstan-all-regions)
@@ -86,7 +95,8 @@ $PY src/shap_it.py         # explanations
 $PY src/plots_it.py        # figures
 $PY src/errors_it.py data/raw/hh_kz_2024_2025.parquet
 $PY src/train.py           # model of the demo
-$PY -m pytest
+$PY src/build_space.py     # static version in space/
+$PY -m pytest              # test_space.py needs Node.js
 ```
 
 Related: [kz-salary-prediction](https://github.com/kuatsaparali/kz-salary-prediction), the same task for all professions.
