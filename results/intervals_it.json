@@ -1,0 +1,134 @@
+{
+  "constant | structured": {
+    "coverage": 0.7866666666666666,
+    "coverage_95ci": [
+      0.7504761904761905,
+      0.819047619047619
+    ],
+    "median_width_kzt": 326479.20294479164,
+    "median_ratio_high_to_low": 2.3967131338157577,
+    "pinball": 0.09453107827412477,
+    "median_mae_kzt": 140868.48796889573
+  },
+  "constant | structured | calibrated": {
+    "coverage": 0.7847619047619048,
+    "coverage_95ci": [
+      0.7485714285714286,
+      0.8171428571428572
+    ],
+    "median_width_kzt": 325940.1472655516,
+    "median_ratio_high_to_low": 2.393460477033938,
+    "pinball": 0.0945342881327311,
+    "median_mae_kzt": 140868.48796889573
+  },
+  "LightGBM quantile | structured": {
+    "coverage": 0.7161904761904762,
+    "coverage_95ci": [
+      0.6761904761904762,
+      0.7542857142857143
+    ],
+    "median_width_kzt": 303143.58516833495,
+    "median_ratio_high_to_low": 2.2284758844259427,
+    "pinball": 0.09767222903659661,
+    "median_mae_kzt": 144836.88959892726
+  },
+  "LightGBM quantile | structured | calibrated": {
+    "coverage": 0.7828571428571428,
+    "coverage_95ci": [
+      0.7485714285714286,
+      0.815285714285714
+    ],
+    "median_width_kzt": 337717.0867206563,
+    "median_ratio_high_to_low": 2.4499086245521386,
+    "pinball": 0.09695438282613297,
+    "median_mae_kzt": 144836.88959892726
+  },
+  "CatBoost quantile | structured": {
+    "coverage": 0.580952380952381,
+    "coverage_95ci": [
+      0.539047619047619,
+      0.6228571428571429
+    ],
+    "median_width_kzt": 215481.9095235815,
+    "median_ratio_high_to_low": 1.8602146279098248,
+    "pinball": 0.10362394874967003,
+    "median_mae_kzt": 143521.52321889374
+  },
+  "CatBoost quantile | structured | calibrated": {
+    "coverage": 0.7790476190476191,
+    "coverage_95ci": [
+      0.7447619047619047,
+      0.8152380952380952
+    ],
+    "median_width_kzt": 341833.393501017,
+    "median_ratio_high_to_low": 2.56052813780088,
+    "pinball": 0.09760212081631262,
+    "median_mae_kzt": 143521.52321889374
+  },
+  "constant | + text": {
+    "coverage": 0.7295238095238096,
+    "coverage_95ci": [
+      0.6914285714285714,
+      0.7695238095238095
+    ],
+    "median_width_kzt": 288215.6044156752,
+    "median_ratio_high_to_low": 2.2005086692878075,
+    "pinball": 0.0935690171613489,
+    "median_mae_kzt": 138506.32497079327
+  },
+  "constant | + text | calibrated": {
+    "coverage": 0.7409523809523809,
+    "coverage_95ci": [
+      0.7028571428571428,
+      0.7771428571428571
+    ],
+    "median_width_kzt": 297166.54852088995,
+    "median_ratio_high_to_low": 2.252263761230936,
+    "pinball": 0.09331513186426463,
+    "median_mae_kzt": 138506.32497079327
+  },
+  "LightGBM quantile | + text": {
+    "coverage": 0.6914285714285714,
+    "coverage_95ci": [
+      0.6514285714285715,
+      0.7314285714285714
+    ],
+    "median_width_kzt": 316203.9158611583,
+    "median_ratio_high_to_low": 2.2869373361472682,
+    "pinball": 0.10165338842099378,
+    "median_mae_kzt": 141413.18988442613
+  },
+  "LightGBM quantile | + text | calibrated": {
+    "coverage": 0.7466666666666667,
+    "coverage_95ci": [
+      0.7085714285714285,
+      0.7828571428571428
+    ],
+    "median_width_kzt": 355972.4314043883,
+    "median_ratio_high_to_low": 2.5506575424448075,
+    "pinball": 0.10022562314431945,
+    "median_mae_kzt": 141413.18988442613
+  },
+  "CatBoost quantile | + text": {
+    "coverage": 0.4533333333333333,
+    "coverage_95ci": [
+      0.4076190476190476,
+      0.49714285714285716
+    ],
+    "median_width_kzt": 161689.8450907797,
+    "median_ratio_high_to_low": 1.5762653300815388,
+    "pinball": 0.10768704389690313,
+    "median_mae_kzt": 139624.63578581536
+  },
+  "CatBoost quantile | + text | calibrated": {
+    "coverage": 0.7352380952380952,
+    "coverage_95ci": [
+      0.6971428571428572,
+      0.7714285714285715
+    ],
+    "median_width_kzt": 327218.4129547627,
+    "median_ratio_high_to_low": 2.351151675249606,
+    "pinball": 0.09520223927425363,
+    "median_mae_kzt": 139624.63578581536
+  }
+}

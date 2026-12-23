@@ -1,0 +1,329 @@
+{
+  "stated": [
+    {
+      "stated": "exact",
+      "n": 41,
+      "median_salary": 310000.0,
+      "mae": 95436.028,
+      "median_ae": 53440.125,
+      "mape": 0.28,
+      "pred_to_true": 1.006
+    },
+    {
+      "stated": "only from",
+      "n": 165,
+      "median_salary": 350000.0,
+      "mae": 131675.364,
+      "median_ae": 90948.938,
+      "mape": 0.335,
+      "pred_to_true": 1.107
+    },
+    {
+      "stated": "only to",
+      "n": 57,
+      "median_salary": 500000.0,
+      "mae": 229479.088,
+      "median_ae": 118590.25,
+      "mape": 0.316,
+      "pred_to_true": 0.852
+    },
+    {
+      "stated": "range",
+      "n": 262,
+      "median_salary": 375000.0,
+      "mae": 134489.831,
+      "median_ae": 89509.234,
+      "mape": 0.291,
+      "pred_to_true": 0.96
+    }
+  ],
+  "salary_band": [
+    {
+      "salary_band": "<250k",
+      "n": 161,
+      "median_salary": 200000.0,
+      "mae": 69140.078,
+      "median_ae": 56946.562,
+      "mape": 0.401,
+      "pred_to_true": 1.292
+    },
+    {
+      "salary_band": "250-500k",
+      "n": 194,
+      "median_salary": 370000.0,
+      "mae": 101162.659,
+      "median_ae": 87212.109,
+      "mape": 0.264,
+      "pred_to_true": 0.969
+    },
+    {
+      "salary_band": "500k-1M",
+      "n": 140,
+      "median_salary": 737000.0,
+      "mae": 186177.441,
+      "median_ae": 147545.344,
+      "mape": 0.234,
+      "pred_to_true": 0.835
+    },
+    {
+      "salary_band": ">1M",
+      "n": 30,
+      "median_salary": 1250000.0,
+      "mae": 571133.53,
+      "median_ae": 519199.531,
+      "mape": 0.422,
+      "pred_to_true": 0.588
+    }
+  ],
+  "level": [
+    {
+      "level": "head",
+      "n": 25,
+      "median_salary": 640000.0,
+      "mae": 186434.303,
+      "median_ae": 125657.031,
+      "mape": 0.333,
+      "pred_to_true": 1.002
+    },
+    {
+      "level": "intern",
+      "n": 3,
+      "median_salary": 100000.0,
+      "mae": 52014.536,
+      "median_ae": 47720.203,
+      "mape": 0.588,
+      "pred_to_true": 1.477
+    },
+    {
+      "level": "junior",
+      "n": 17,
+      "median_salary": 240000.0,
+      "mae": 69035.677,
+      "median_ae": 72668.703,
+      "mape": 0.321,
+      "pred_to_true": 1.125
+    },
+    {
+      "level": "lead",
+      "n": 6,
+      "median_salary": 387725.0,
+      "mae": 349807.38,
+      "median_ae": 152320.906,
+      "mape": 0.383,
+      "pred_to_true": 1.277
+    },
+    {
+      "level": "middle",
+      "n": 22,
+      "median_salary": 700000.0,
+      "mae": 166946.351,
+      "median_ae": 131675.625,
+      "mape": 0.244,
+      "pred_to_true": 0.85
+    },
+    {
+      "level": "senior",
+      "n": 37,
+      "median_salary": 950000.0,
+      "mae": 230371.493,
+      "median_ae": 234736.125,
+      "mape": 0.284,
+      "pred_to_true": 0.832
+    },
+    {
+      "level": "unknown",
+      "n": 415,
+      "median_salary": 345000.0,
+      "mae": 129325.395,
+      "median_ae": 78053.438,
+      "mape": 0.307,
+      "pred_to_true": 1.006
+    }
+  ],
+  "role": [
+    {
+      "role": "BI-аналитик, аналитик данных",
+      "n": 10,
+      "median_salary": 300000.0,
+      "mae": 152100.567,
+      "median_ae": 56992.406,
+      "mape": 0.321,
+      "pred_to_true": 1.127
+    },
+    {
+      "role": "DevOps-инженер",
+      "n": 5,
+      "median_salary": 1000000.0,
+      "mae": 277659.719,
+      "median_ae": 319466.312,
+      "mape": 0.294,
+      "pred_to_true": 0.681
+    },
+    {
+      "role": "Бизнес-аналитик",
+      "n": 18,
+      "median_salary": 600000.0,
+      "mae": 262870.696,
+      "median_ae": 159057.172,
+      "mape": 0.319,
+      "pred_to_true": 0.943
+    },
+    {
+      "role": "Дата-сайентист",
+      "n": 3,
+      "median_salary": 250000.0,
+      "mae": 130882.151,
+      "median_ae": 72668.703,
+      "mape": 0.579,
+      "pred_to_true": 1.484
+    },
+    {
+      "role": "Менеджер продукта",
+      "n": 15,
+      "median_salary": 500000.0,
+      "mae": 82267.734,
+      "median_ae": 57846.938,
+      "mape": 0.184,
+      "pred_to_true": 1.002
+    },
+    {
+      "role": "Программист, разработчик",
+      "n": 152,
+      "median_salary": 600000.0,
+      "mae": 202038.082,
+      "median_ae": 141258.031,
+      "mape": 0.33,
+      "pred_to_true": 0.977
+    },
+    {
+      "role": "Продуктовый аналитик",
+      "n": 3,
+      "median_salary": 1000000.0,
+      "mae": 387406.208,
+      "median_ae": 431460.625,
+      "mape": 0.559,
+      "pred_to_true": 0.569
+    },
+    {
+      "role": "Руководитель группы разработки",
+      "n": 11,
+      "median_salary": 500450.0,
+      "mae": 195511.844,
+      "median_ae": 210523.312,
+      "mape": 0.345,
+      "pred_to_true": 1.275
+    },
+    {
+      "role": "Руководитель отдела аналитики",
+      "n": 2,
+      "median_salary": 527500.0,
+      "mae": 134987.859,
+      "median_ae": 134987.859,
+      "mape": 0.385,
+      "pred_to_true": 1.271
+    },
+    {
+      "role": "Сетевой инженер",
+      "n": 17,
+      "median_salary": 355000.0,
+      "mae": 66915.927,
+      "median_ae": 46815.312,
+      "mape": 0.194,
+      "pred_to_true": 1.037
+    },
+    {
+      "role": "Системный администратор",
+      "n": 77,
+      "median_salary": 320000.0,
+      "mae": 101773.832,
+      "median_ae": 66707.281,
+      "mape": 0.271,
+      "pred_to_true": 0.917
+    },
+    {
+      "role": "Системный аналитик",
+      "n": 7,
+      "median_salary": 500000.0,
+      "mae": 228537.375,
+      "median_ae": 203011.188,
+      "mape": 0.344,
+      "pred_to_true": 1.307
+    },
+    {
+      "role": "Системный инженер",
+      "n": 16,
+      "median_salary": 287500.0,
+      "mae": 122913.438,
+      "median_ae": 69167.188,
+      "mape": 0.318,
+      "pred_to_true": 1.068
+    },
+    {
+      "role": "Специалист по информационной безопасности",
+      "n": 27,
+      "median_salary": 300000.0,
+      "mae": 130590.512,
+      "median_ae": 80320.188,
+      "mape": 0.393,
+      "pred_to_true": 1.057
+    },
+    {
+      "role": "Специалист технической поддержки",
+      "n": 132,
+      "median_salary": 250000.0,
+      "mae": 66727.775,
+      "median_ae": 59458.641,
+      "mape": 0.276,
+      "pred_to_true": 1.006
+    },
+    {
+      "role": "Тестировщик",
+      "n": 14,
+      "median_salary": 475000.0,
+      "mae": 166499.694,
+      "median_ae": 128447.078,
+      "mape": 0.466,
+      "pred_to_true": 1.104
+    },
+    {
+      "role": "Технический директор (CTO)",
+      "n": 15,
+      "median_salary": 700000.0,
+      "mae": 211647.808,
+      "median_ae": 125657.031,
+      "mape": 0.307,
+      "pred_to_true": 0.945
+    },
+    {
+      "role": "Технический писатель",
+      "n": 1,
+      "median_salary": 325000.0,
+      "mae": 15448.281,
+      "median_ae": 15448.281,
+      "mape": 0.048,
+      "pred_to_true": 0.952
+    }
+  ],
+  "learning_curve_r2": {
+    "400": [
+      0.5617611050605774,
+      0.020478740219506956
+    ],
+    "800": [
+      0.5888056755065918,
+      0.011027955252851445
+    ],
+    "1500": [
+      0.602660620212555,
+      0.004507091349788464
+    ],
+    "2200": [
+      0.624501895904541,
+      0.0030985173118405623
+    ],
+    "3027": [
+      0.6347798943519593,
+      0.002309596170812028
+    ]
+  }
+}
